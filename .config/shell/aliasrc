@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# Git
+alias g='git'
+alias gc='git commit'
+alias gcm='git commit -m'
+alias gl="git log --pretty=oneline --abbrev-commit"
+alias gph='git push'
+alias gpl='git pull'
+alias gs='git status'
+
+# Docker
+alias d='docker'
+
+# Other
+alias ..='cd ..'
+alias ...='cd ../..'
+alias .3='cd ../../..'
+alias .4='cd ../../../..'
+alias .5='cd ../../../../..'

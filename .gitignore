@@ -1,10 +1,12 @@
 # Files
 .DS_Store
+.zsh_history
 *.bak
 *.log
 
 # Directories
 __pycache__
+.zsh_sessions/
 /.local/lib
 /.local/share
 /nerd-fonts
